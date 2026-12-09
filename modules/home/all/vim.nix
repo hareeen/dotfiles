@@ -15,8 +15,8 @@ in
   programs.nixvim = {
     enable = true;
 
-    extraPlugins = [ pkgs.vimPlugins.kanso-nvim ];
-    colorscheme = "kanso-ink";
+    extraPlugins = [ pkgs.vimPlugins.mellow-nvim ];
+    colorscheme = "mellow";
 
     opts = {
       expandtab = true;

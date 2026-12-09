@@ -15,9 +15,9 @@ in
     enableFishIntegration = opt.enableFish;
 
     settings = {
-      theme = "Kanso Ink";
+      theme = "Mellow";
       font-family = [
-        "BlexMono Nerd Font"
+        "Source Code Pro"
         "Pretendard"
       ];
       font-size = 11;
